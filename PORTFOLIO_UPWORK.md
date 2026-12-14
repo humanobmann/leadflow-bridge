@@ -28,7 +28,7 @@ The integration handles temporary network failures through bounded retries, dist
 
 **Suggested tags:** Python, API Integration, FastAPI, REST API, Automation
 
-**GitHub link:** Add only after the repository actually exists and the contents have been reviewed.
+**GitHub link:** [https://github.com/humanobmann/leadflow-bridge](https://github.com/humanobmann/leadflow-bridge)
 
 ## Deutsch · sinngemäße Übersetzung
 
@@ -44,7 +44,7 @@ Ich habe dieses eigenständige, KI-unterstützte Python-Referenzprojekt entwicke
 
 Vorübergehende Netzwerkprobleme werden durch begrenzte Wiederholungsversuche behandelt. Das Programm erkennt bereits vorhandene Datensätze und weist widersprüchliche Änderungen unter derselben ID zurück. Dazu kommen ein interaktives, schreibgeschütztes Dashboard, automatisierte Regressionstests, eine dokumentierte Installation und ein reproduzierbarer vollständiger Probelauf.
 
-**Lokal überprüft:** Vier fiktive Kontakte erfolgreich importiert. Beim zweiten Import wurden keine weiteren Datensätze erzeugt. Im Projekt sind 20 erfolgreiche Tests sowie ein tatsächlicher HTTP-Probelauf von API und Kommandozeile dokumentiert.
+**Lokal überprüft:** Vier fiktive Kontakte erfolgreich importiert. Beim zweiten Import wurden keine weiteren Datensätze erzeugt. Im Projekt sind 21 erfolgreiche Tests sowie ein tatsächlicher HTTP-Probelauf von API und Kommandozeile dokumentiert.
 
 **Technologien:** Python, FastAPI, HTTPX, Pydantic, SQLite, REST API, Pytest, HTML/CSS/JavaScript und GitHub-Actions-Konfiguration.
 

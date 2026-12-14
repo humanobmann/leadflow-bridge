@@ -29,12 +29,15 @@
 
 The Upwork cover is 4:3, business-benefit led, uses original AI-generated background art, and does not assert a customer ROI. The architecture is available as editable SVG; the cover SVG combines editable text/vector elements with an embedded raster illustration. The screenshot shows fictional data.
 
+## Public repository check · 14 December 2026
+
+The personal GitHub repository is public. The [GitHub Actions reference run](https://github.com/humanobmann/leadflow-bridge/actions/runs/44104808670) for commit `736447025ea4` passed the package tests, the real local HTTP demo, and the wheel build on Python 3.10, 3.12 and 3.13. A separate local HTTP smoke check on 14 December stored four fictional records on the first import and zero new records on the second. This is not a browser-network test, a commercial CRM connection, or evidence that a GitHub Release has been published.
+
 ## Not yet verified / not delivered
 
 * No commercial CRM (HubSpot, Salesforce, etc.) connected.
 * No real client data used, contract delivered, testimonials or ROI demonstrated.
-* No public GitHub repository or Upwork portfolio item published.
-* No remote GitHub Actions run observed. Local tests used Python 3.13; other interpreter versions are configured in CI but not executed here.
+* No versioned GitHub Release was found on 14 December 2026; no live Upwork portfolio item was verified.
 * Browser-to-local-server navigation and real in-browser HTTP fetch were prevented by the sandbox. This is not a passing browser-network E2E test.
 * No production security certification or vulnerability scan with specialized external auditing tools claimed.
 
