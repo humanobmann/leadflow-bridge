@@ -2,23 +2,11 @@
 
 ## 1. GitHub
 
-The correct personal owner for this freelancer project is the GitHub user **humanobmann**, not a political group or the Menschlichkeit Österreich organization. No repository has been created or uploaded by this package.
+The [personal repository](https://github.com/humanobmann/leadflow-bridge) already exists and is public under **humanobmann**. Do not initialize a new repository, overwrite its history, or push directly to `main`.
 
-1. Review repository contents and rights to all included assets.
-2. Create a **public** personal repository named `leadflow-bridge` at https://github.com/new without initializing it with GitHub's README.
-3. Unzip the archive; open a terminal inside the `leadflow-bridge` project directory.
-4. Run:
-
-```bash
-git init
-git branch -M main
-git add .
-git commit -m "Publish LeadFlow Bridge portfolio demo v2.0"
-git remote add origin https://github.com/humanobmann/leadflow-bridge.git
-git push -u origin main
-```
-
-These commands publish the project to your **own new** repository. Do not run them in another existing work repository. GitHub authentication and repository creation must be completed separately.
+1. Review the current contents and rights to the included assets.
+2. Review the documentation changes in a PR, then require green CI on the exact release commit. The [existing reference run](https://github.com/humanobmann/leadflow-bridge/actions/runs/44104808670) is for `736447025ea4`, not for an unpublished change.
+3. After separate approval, if a versioned GitHub release is wanted, use the unused `v2.0.0` tag only on the confirmed release commit. Describe the software as a **local demo**. Do not include real records or publish an unverified binary.
 
 ## 2. Upwork Portfolio
 
@@ -32,7 +20,7 @@ Upload the three images **in this order**, from the `assets/upwork/` folder:
 
 Each is **1000 × 750 pixels (4:3)**, in PNG format. Upwork's official recommendation is 1000 × 750 for portfolio images: https://support.upwork.com/hc/en-us/articles/360016144974-How-to-enhance-your-freelancer-profile
 
-After the GitHub repository is published, include its verified URL as supporting evidence. The ChatGPT Upwork plugin available in this workflow cannot publish portfolio items directly, so this step must be completed through the website or a browser-enabled Work workflow with authorization.
+Use the [already public source repository](https://github.com/humanobmann/leadflow-bridge) as supporting evidence. Publishing or editing the Upwork portfolio is a separate action.
 
 ## 3. Final public claims review
 
@@ -42,4 +30,4 @@ Do **not** claim: a HubSpot/Salesforce integration, real customer project, clien
 
 ## Deutsch kurz
 
-Im persönlichen GitHub-Konto `humanobmann` ein neues, leeres öffentliches Repository `leadflow-bridge` anlegen. Das bereinigte ZIP entpacken und nur dort hochladen. Anschließend bei Upwork unter Portfolio ein eigenes Demonstrationsprojekt erstellen. Die drei Bilder aus `assets/upwork/` verwenden und die englische Beschreibung aus `PORTFOLIO_UPWORK.md` einfügen. Das Projekt nicht als Kundenauftrag darstellen.
+Das [bestehende öffentliche Repo](https://github.com/humanobmann/leadflow-bridge) verwenden, kein zweites anlegen. Vor einem versionierten Release die Rechte prüfen und CI für den genauen Commit abwarten. Bei Upwork kann die Demo nach gesonderter Freigabe mit den drei Bildern aus `assets/upwork/` gezeigt werden. Das Projekt nicht als Kundenauftrag darstellen.
